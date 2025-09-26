@@ -8,7 +8,7 @@ passport.use(
     {
       clientID: process.env.GOOGLE_CLIENT_ID,
       clientSecret: process.env.GOOGLE_CLIENT_SECRET,
-      callbackURL: "/api/auth/google/callback", // This must match the redirect URI in your Google Cloud Console
+       callbackURL: "https://norteasttravels-backend.onrender.com/api/auth/google/callback",// This must match the redirect URI in your Google Cloud Console
     },
     async (accessToken, refreshToken, profile, done) => {
       // This function is called after a user successfully authenticates with Google.
