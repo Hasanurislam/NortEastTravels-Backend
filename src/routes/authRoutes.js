@@ -81,7 +81,7 @@ router.get(
     });
 
     // Redirect the user back to the frontend application, passing the token in the URL.
-    res.redirect(`http://localhost:5173/auth/callback?token=${token}`);
+    res.redirect(`https://nort-east-travels-frontend.vercel.app/auth/callback?token=${token}`);
   }
 );
 
